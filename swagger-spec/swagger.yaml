@@ -303,6 +303,13 @@ tags:
           + `banner_path`, `logo_path`, and `header_text`
           + `email_contact`
 
+  - name: Non-versioned Changes
+    x-traitTag: true
+    description: >-
+      This is a list of changes to the OSF that changes or removes the API’s functionality, but is not versioned because it’s not a change to the API, but to the OSF itself, and cannot be versioned.
+
+      + 12/2026: File check-out related functionality has been removed from the Nodes endpoints.
+
   - name: Filtering
     x-traitTag: true
     description: >-
