@@ -70,10 +70,6 @@ properties:
         type: string
         readOnly: true
         description: 'Global unique identifier (GUID) for this file (if one has been assigned).'
-      checkout:
-        type: string
-        readOnly: true
-        description: 'SOON TO BE DEPRECATED, see relationships checkout.'
       tags:
         type: array
         items:
@@ -95,11 +91,6 @@ properties:
         format: URL
         readOnly: true
         description: A link to the node the file is on.
-      checkout:
-        type: string
-        format: URL
-        readOnly: true
-        description: A link to the user who checked out the file.
       comments:
         type: string
         format: URL

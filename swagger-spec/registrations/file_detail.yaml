@@ -89,7 +89,6 @@ get:
               path: "/553e69248c5e4a219919ea54"
               current_user_can_comment: true
               guid: sejcv
-              checkout:
               tags: []
               size: 216945
             type: files
